@@ -1,2 +1,1 @@
-sla
-salam
+print("سلام دنیا")
